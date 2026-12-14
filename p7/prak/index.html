@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Penilaian Mahasiswa</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            margin: 40px;
+            color: #222;
+        }
+        .container {
+            max-width: 420px;
+            background-color: #fff;
+            padding: 24px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+        h2 {
+            margin-top: 0;
+        }
+        .form-group {
+            margin-bottom: 14px;
+        }
+        label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: bold;
+        }
+        input {
+            width: 100%;
+            padding: 8px 10px;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        button {
+            padding: 10px 16px;
+            background-color: #2563eb;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        button:hover {
+            background-color: #1d4ed8;
+        }
+        #hasil {
+            margin-top: 16px;
+            padding: 10px 12px;
+            border-radius: 4px;
+            font-weight: bold;
+            min-height: 20px;
+        }
+        .sukses {
+            background-color: #dcfce7;
+            color: #166534;
+        }
+        .gagal {
+            background-color: #fee2e2;
+            color: #991b1b;
+        }
+        .error {
+            background-color: #fef3c7;
+            color: #92400e;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Form Penilaian Mahasiswa</h2>
+
+        <div class="form-group">
+            <label for="nama">Nama Mahasiswa</label>
+            <input type="text" id="nama" placeholder="Masukkan nama mahasiswa">
+        </div>
+
+        <div class="form-group">
+            <label for="nilai">Nilai (0–100)</label>
+            <input type="number" id="nilai" placeholder="Masukkan nilai (0-100)" min="0" max="100">
+        </div>
+
+        <button id="btnProses">Proses Nilai</button>
+
+        <p id="hasil"></p>
+    </div>
+
+    <script>
+        const inputNama = document.getElementById("nama");
+        const inputNilai = document.getElementById("nilai");
+        const btnProses = document.getElementById("btnProses");
+        const hasil = document.getElementById("hasil");
+
+        function tentukanStatus(nilai) {
+            return nilai >= 60 ? "Lulus" : "Tidak Lulus";
+        }
+
+        function prosesNilai() {
+            const nama = inputNama.value.trim();
+            const nilaiTeks = inputNilai.value.trim();
+
+            if (nama === "") {
+                hasil.textContent = "Nama wajib diisi!";
+                hasil.className = "error";
+                return;
+            }
+
+            if (nilaiTeks === "") {
+                hasil.textContent = "Nilai wajib diisi!";
+                hasil.className = "error";
+                return;
+            }
+
+            const nilai = Number(nilaiTeks);
+            if (Number.isNaN(nilai) || nilai < 0 || nilai > 100) {
+                hasil.textContent = "Nilai harus berada pada rentang 0–100!";
+                hasil.className = "error";
+                return;
+            }
+
+            const status = tentukanStatus(nilai);
+            hasil.textContent = `${nama} — ${nilai} — ${status}`;
+            hasil.className = status === "Lulus" ? "sukses" : "gagal";
+        }
+
+        btnProses.addEventListener("click", prosesNilai);
+    </script>
+</body>
+</html>

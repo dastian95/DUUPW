@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Praktikum function</h2>
+    <button onclick="salam()">tampilkan salam</button>
+
+    <script>
+        function salam(url, filename) {
+            alert("ini tanda virus sudah di download")
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = filename;
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+        }
+
+        // Contoh pemanggilan
+        salam('/README.md', 'README.md');
+
+    </script>
+</body>
+</html>

@@ -7,25 +7,23 @@
 
 ## Daftar Praktikum (Prak)
 
-Berikut adalah daftar folder dan file praktikum (`prak`) di setiap folder materi `belajar_html`:
+Berikut adalah daftar folder dan file praktikum (`prak`) di setiap folder materi `p1` - `p6`:
 
-### 1. `belajar_html1`
+### 1. `p1`
 * *Belum saya pindahakan folder projek nya.*
 
-### 2. `belajar_html2`
+### 2. `p2`
 * *Sudah ada namanya (`index.html`) di dalam.*
 
-### 3. `belajar_html3`
-* **Folder Praktikum 3**: [`belajar_html3/prak3/`](belajar_html3/prak3/)
-  * Lokasi: `./belajar_html3/prak3/`
-  * Halaman Utama: [`belajar_html3/prak3/index.html`](belajar_html3/prak3/index.html)
-  * File Pendukung: [`belajar_html3/prak3/foto.jpg`](belajar_html3/prak3/foto.jpg)
-* **File Arsip Praktikum 3**: [`belajar_html3/prak3.zip`](belajar_html3/prak3.zip)
-  * Lokasi: `./belajar_html3/prak3.zip`
+### 3. `p3`
+* **Folder Praktikum 3**: [`p3/prak3/`](p3/prak3/)
+  * Lokasi: `./p3/prak3/`
+  * Halaman Utama: [`p3/prak3/index.html`](p3/prak3/index.html)
+  * File Pendukung: [`p3/prak3/foto.jpg`](p3/prak3/foto.jpg)
 
-### 4. `belajar_html4`
-* **Folder Praktikum 4**: [`belajar_html4/prak4/`](belajar_html4/prak4/)
-  * Lokasi: `./belajar_html4/prak4/`
-  * Halaman Utama: [`belajar_html4/prak4/burung.html`](belajar_html4/prak4/burung.html)
-  * Stylesheet: [`belajar_html4/prak4/css/styleku.css`](belajar_html4/prak4/css/styleku.css)
-  * Folder Gambar: [`belajar_html4/prak4/images/`](belajar_html4/prak4/images/) (berisi `burung1.png` - `burung6.png`)
+### 4. `p4`
+* **Folder Praktikum 4**: [`p4/prak4/`](p4/prak4/)
+  * Lokasi: `./p4/prak4/`
+  * Halaman Utama: [`p4/prak4/burung.html`](p4/prak4/burung.html)
+  * Stylesheet: [`p4/prak4/css/styleku.css`](p4/prak4/css/styleku.css)
+  * Folder Gambar: [`p4/prak4/images/`](p4/prak4/images/) (berisi `burung1.png` - `burung6.png`)

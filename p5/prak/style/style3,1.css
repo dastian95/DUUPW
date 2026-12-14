@@ -1,0 +1,46 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    min-height: 100vh;
+}
+
+nav {
+    background-color: #ffc0cb;
+    width: 20%;
+    padding: 20px;
+}
+
+.main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+header,
+footer {
+    background-color: #e8dd82;
+    height: 100px;
+    padding: 20px;
+}
+
+.content {
+    flex: 1;
+    display: flex;
+}
+
+article {
+    background-color: #ffffff;
+    flex: 3;
+    padding: 20px;
+}
+
+aside {
+    background-color: #00ffff;
+    flex: 1;
+    padding: 20px;
+}
