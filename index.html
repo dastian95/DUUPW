@@ -3,11 +3,44 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="asset/script/tailwindcss-browser.js"></script>
     <title>Panel Praktikum - Desain UI/UX &amp; Web</title>
     
 </head>
-    <frameset cols="14%, 86%">
-        <frame src="sidebar.html" name="menuframe">
-        <frame src="main.html" name="showframe">
-    </frameset>
+<body class="flex h-screen overflow-hidden">
+
+    <!-- Sidebar kiri (terbuka: w-64, tertutup: sisa 1 strip w-12) -->
+    <aside id="sidebar" class="w-64 shrink-0 flex flex-col bg-[#99f74c] text-black transition-all duration-300 overflow-hidden">
+        <!-- Baris tombol di dalam sidebar -->
+        <div class="flex items-center justify-between p-2 border-b border-slate-700">
+            <span id="sidebarTitle" class="font-bold text-sm truncate pl-2">DUUPW</span>
+            <button id="toggleBtn" title="Buka/Tutup Sidebar"
+                class="w-8 h-8 flex items-center justify-center rounded hover:bg-slate-700 cursor-pointer shrink-0">
+                ☰
+            </button>
+        </div>
+
+        <!-- Isi menu sidebar -->
+        <iframe id="sidebarFrame" src="sidebar.html" name="menuframe" class="flex-1 w-full border-0"></iframe>
+    </aside>
+
+    <!-- Area utama kanan (100% murni konten, tidak terhalang apa pun) -->
+    <main class="flex-1 min-w-0">
+        <iframe src="main.html" name="showframe" class="w-full h-full border-0"></iframe>
+    </main>
+
+    <script>
+        const sidebar = document.getElementById("sidebar");
+        const sidebarFrame = document.getElementById("sidebarFrame");
+        const sidebarTitle = document.getElementById("sidebarTitle");
+        const toggleBtn = document.getElementById("toggleBtn");
+
+        toggleBtn.addEventListener("click", () => {
+            sidebar.classList.toggle("w-64");
+            sidebar.classList.toggle("w-12");
+            sidebarFrame.classList.toggle("hidden");
+            sidebarTitle.classList.toggle("hidden");
+        });
+    </script>
+</body>
 </html>

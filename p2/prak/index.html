@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Pemesanan Barang</title>
+    <link rel="stylesheet" href="../asset/style.css">
+</head>
+<body>
+    <nav>
+        <a href="#">Home</a> |
+        <a href="#">Generate Link</a> |
+        <a href="#">Transaction History</a> |
+        <a href="#">Policy</a> |
+        <a href="#">Logout</a>
+    </nav>
+
+    <form action="hasil.html" method="get">
+        <table cellpadding="6">
+            <tr valign="top">
+                <td width="210">
+                    <div class="box-img"></div>
+                    <input type="file" name="picture" accept="image/*">
+                </td>
+                <td>
+                    <table cellpadding="5">
+                        <tr>
+                            <td><label for="title">Title Here :</label></td>
+                            <td><input type="text" id="title" name="title" value="MacBook Air £800" size="40" required></td>
+                        </tr>
+                        <tr valign="top">
+                            <td><label for="description">Description :</label></td>
+                            <td>
+                                <textarea id="description" name="description" rows="4" cols="38">Year : 2009
+Model :
+Condition : Mint</textarea>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><label for="account_number">Account Number :</label></td>
+                            <td><input type="text" id="account_number" name="account_number" value="123-456-789-0" size="40"></td>
+                        </tr>
+                        <tr>
+                            <td><label for="bank">Bank :</label></td>
+                            <td>
+                                <select id="bank" name="bank">
+                                    <option value="HSBC" selected>HSBC</option>
+                                    <option value="BCA">BCA</option>
+                                    <option value="BNI">BNI</option>
+                                    <option value="Mandiri">Mandiri</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><label for="account_holder">Account Holder :</label></td>
+                            <td><input type="text" id="account_holder" name="account_holder" value="Name Here" size="40"></td>
+                        </tr>
+                        <tr valign="top">
+                            <td><label for="transaction">Transaction :</label></td>
+                            <td>
+                                <input type="number" id="transaction" name="transaction" value="1" min="1" max="10"><br>
+                                <small>* if the transaction is for 3 person, choose 3 from the drop-down list</small><br>
+                                <label><input type="checkbox" name="send_phone" checked> Send to Mobile Phone</label><br>
+                                <label><input type="checkbox" name="send_email" checked> Send to Email</label>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><label for="mobile_phone">Send to Mobile Phone :</label></td>
+                            <td><input type="text" id="mobile_phone" name="mobile_phone" value="1234567890, 1234567891" size="40"></td>
+                        </tr>
+                        <tr>
+                            <td><label for="email">Send to Email :</label></td>
+                            <td><input type="text" id="email" name="email" value="mfmm2g13@soton.ac.uk, fys_06@yahoo.com" size="40"></td>
+                        </tr>
+                        <tr>
+                            <td></td>
+                            <td><button type="submit" class="btn-hijau">Generate Nabr Link</button></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
