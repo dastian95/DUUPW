@@ -5,7 +5,20 @@
 
 ---
 
-## Daftar Praktikum (Prak)
+## Struktur & Penamaan Folder
+
+Untuk memudahkan penulisan URL / alamat link agar tetap singkat dan konsisten, struktur folder di repositori ini menggunakan konvensi berikut:
+
+* **`p1` – `p9`** (`p` = *Pertemuan / Praktikum*): folder utama untuk masing-masing modul pertemuan.
+* **`latihan/`**: berisi file latihan atau tutorial yang diikuti dari modul.
+* **`prak/`** (`prak` = *Praktikum Mandiri*): berisi tugas praktikum individu/mandiri dari modul tersebut.
+* **`asset/`**: berisi file pendukung seperti CSS, gambar, dan script.
+
+Contoh pola URL: `./p2/prak/` untuk tugas praktikum 2, atau `./p7/latihan/` untuk latihan praktikum 7.
+
+---
+
+## Daftar Praktikum (`prak`)
 
 Berikut adalah daftar folder dan file praktikum (`prak`) di setiap folder materi `p1` - `p9`:
 
@@ -13,7 +26,11 @@ Berikut adalah daftar folder dan file praktikum (`prak`) di setiap folder materi
 * **Halaman Utama**: [`p1/index.html`](p1/index.html)
 
 ### 2. `p2`
-* **Halaman Utama**: [`p2/index.html`](p2/index.html)
+* **Latihan 2 (Form Pemesanan Pizza)**: [`p2/latihan/index.html`](p2/latihan/index.html)
+* **Folder Praktikum 2 (Form Pemesanan Barang)**: [`p2/prak/`](p2/prak/)
+  * Halaman Form: [`p2/prak/index.html`](p2/prak/index.html)
+  * Halaman Hasil: [`p2/prak/hasil.html`](p2/prak/hasil.html)
+  * Stylesheet: [`p2/asset/style.css`](p2/asset/style.css)
 
 ### 3. `p3`
 * **Folder Praktikum 3**: [`p3/prak/`](p3/prak/)
